@@ -30,7 +30,7 @@ latest_posts:
 
 I am a PhD candidate in the Elmore Family School of Electrical and Computer Engineering at Purdue University, co-advised by [Prof. Philip E. Paré](https://sites.google.com/view/philpare) and [Prof. Junjie Qin](https://engineering.purdue.edu/people/junjie.qin.1). I received a MSc in Electrical and Computer Engineering from Purdue University and a BSc in Electrical Engineering from Escuela Superior Politécnica del Litoral in Guayaquil, Ecuador.
 
-My research focuses on the distributed optimization of networked dynamical systems under uncertainty, with applications in supply chains, power systems and epidemic processes. 
+My research focuses on the distributed optimization of networked dynamical systems under uncertainty, with applications in supply chains, power systems and epidemic processes.
 
 <!--Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 

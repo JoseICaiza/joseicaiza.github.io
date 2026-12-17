@@ -1,189 +1,197 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
+  name: José I. Caiza
+  label: Ph.D. Candidate in Electrical and Computer Engineering, Purdue University
+  email: jcaiza@purdue.edu
+  website: https://joseicaiza.github.io
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    city: West Lafayette
+    region: IN
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Purdue University
+        location: West Lafayette, IN
+        studyType: Ph.D. in Electrical and Computer Engineering
+        start_date: 2023
+        end_date: 2027
         highlights:
-          - Description 1.
-          - Description 2.
+          - Expected July 2027
+          - "Advisors: Dr. Philip E. Paré and Dr. Junjie Qin"
+          - "Thesis: *Resilient Distributed Optimization under Behavior Contagion*"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Purdue University
+        location: West Lafayette, IN
+        studyType: M.Sc. in Electrical and Computer Engineering
+        start_date: 2021
+        end_date: 2023
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: *Optimal Ordering Policies for Supply Networks with Disruptions*"
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - institution: Escuela Superior Politécnica del Litoral
+        location: Guayaquil, Ecuador
+        studyType: B.Sc. in Electrical Engineering
+        start_date: 2019
+        end_date: 2019
         highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "Senior Thesis: *Implementation of a Cascaded Automatic Control with PLCs*"
 
     Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - title: Perry Graduate Teaching Fellowship
+        awarder: Mechanical Engineering, Purdue University
+        date: 2026
+        summary: Fall 2026
+      - title: Graduate Student Fellowship
+        awarder: Lawrence Berkeley National Laboratory
+        date: 2024
+        summary: June – August 2024
+      - title: Fulbright Foreign Student Award
+        awarder: U.S. Department of State
+        date: 2021
+        summary: 2021 – 2023
+      - title: Graduate Tuition Scholarship
+        awarder: Purdue University Graduate School
+        date: 2021
+        summary: 2021 – 2023
+      - title: Best Industrial Electronics & Control Systems Award
+        awarder: IEEE Ecuador Technical Chapters Meeting (ETCM)
+        date: 2019
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - heading: Journals
+      - bullet: "**J. I. Caiza**, J. Qin, P. E. Paré, [Disruptions in Multiperiod Stochastic Inventory Control for Decentralized Serial Networks](https://ieeexplore.ieee.org/document/11408900), *IEEE Transactions on Control of Network Systems (TCNS)*, 2026"
+      - bullet: "S. Gracy, **J. I. Caiza**, P. E. Paré, C. A. Uribe, [Multi-Competitive Time-Varying Networked SIS Model with an Infrastructure Network](https://www.sciencedirect.com/science/article/abs/pii/S2468601824000154), *IFAC Journal of Systems and Control (IFAC-JSC): Special Issue on Systems and Control in Biological and Medical Systems*, 2024"
+      - heading: Conferences (peer-reviewed)
+      - bullet: "S. Samadi, **J. I. Caiza**, S. Gracy, P. E. Paré, [A Networked SIS Epidemic-Opinion Model with Higher-Order Interactions](https://arxiv.org/abs/2608.31032), in *Proceedings of the 65th IEEE Conference on Decision and Control (CDC)*, 2026"
+      - bullet: "**J. I. Caiza**, J. Qin, P. E. Paré, [Global and Distributed Reproduction Numbers of a Multilayer SIR Model with an Infrastructure Network](https://ieeexplore.ieee.org/document/10886419), in *Proceedings of the 63rd IEEE Conference on Decision and Control (CDC)*, 2024"
+      - bullet: "**J. I. Caiza**, I. Walter, J. Panchal, J. Qin, P. E. Paré, [Optimal Ordering Policies for Multi-Echelon Supply Networks](https://ieeexplore.ieee.org/document/9993172), in *Proceedings of the 61st IEEE Conference on Decision and Control (CDC)*, 2022"
+      - bullet: "**J. I. Caiza**, D. Morán, D. Plaza, [Improvements on Disturbances Rejection in Steam Distillation through IMC-based PID Design](https://ieeexplore.ieee.org/document/9014885), in *Proceedings of the 4th IEEE Ecuador Technical Chapters Meeting (ETCM)*, 2019"
+      - heading: Under Review
+      - bullet: "**J. I. Caiza**, J. Qin, P. E. Paré, [Local Reproduction Numbers for Analysis and Optimal Mitigation of Epidemic Processes](https://arxiv.org/abs/2610.09066), under review for *IEEE Transactions on Control of Network Systems (TCNS)*, 2026"
+      - bullet: "**J. I. Caiza**, J. Qin, P. E. Paré, Network Cluster-based Upper Bounds of the Basic Reproduction Number for Epidemic Mitigation, under review for *Proceedings of the American Control Conference (ACC)*, 2027"
+      - bullet: "**J. I. Caiza**, J. Wayment, J. Panchal, P. E. Paré, Product Update Strategies for Clustered Populations: A Basic Reproduction Number Approach, under review for *Proceedings of the American Control Conference (ACC)*, 2027"
+      - heading: Working Papers
+      - bullet: "**J. I. Caiza**, J. Qin, P. E. Paré, Online Network-Constrained Scheduling of Flexible Loads via Lyapunov Optimization: An Application to Data Centers, 2026"
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+    Research Experience:
+      - company: Purdue University
+        position: Research Assistant
+        location: West Lafayette, IN
+        start_date: 2021
+        end_date: Present
+        summary: Aug 2021 – Present
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Characterized a risk-aware optimal threshold policy for a multi-stage stochastic inventory control, quantifying the asymptotic effect of supply chain disruptions on firms' long-term net income
+          - Designed a dual-decomposition distributed algorithm for resource allocation to control networked epidemic processes, achieving a 30% reduction in computation time under budget constraints
+          - Implemented a data-driven incremental algorithm to quantify the risk of solar energy integration in large-scale power systems using the Conditional Value at Risk (CVaR) and polyhedral approximations
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - company: Lawrence Berkeley National Laboratory
+        position: Visiting Researcher
+        location: Berkeley, CA
+        start_date: 2024
+        end_date: 2024
+        summary: June – August 2024
+        highlights:
+          - Developed Python parsers to process and analyze datasets from two utility companies (~185k customers each), enabling quantitative modeling of large-scale power distribution networks
+          - Validated data-driven models of large-scale power distribution networks by modeling system losses in power flow analysis, yielding a 91% model fit between measured data and simulations
+          - Quantified cost implications of grid expansion scenarios using load forecasts and solar integration through the LODGE model, informing optimal grid planning decisions
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - company: Escuela Superior Politécnica del Litoral
+        position: Research Assistant
+        location: Guayaquil, Ecuador
+        start_date: 2019
+        end_date: 2019
+        summary: Aug – Dec 2019
+        highlights:
+          - Applied Ensemble Kalman Filter (EnKF) for dynamic state estimation in non-linear transmission power systems with real-time inputs, achieving a 94% accuracy under measurement uncertainty
+          - Developed a multi-loop control system for steam distillation process model by using the internal model control to reject disturbances and maintain system stability
+
+    Teaching:
+      - company: Purdue University
+        position: Instructor, ME 36500 Measurement and Control Systems I
+        location: West Lafayette, IN
+        start_date: 2026
+        end_date: 2026
+        summary: Fall 2026
+        highlights:
+          - Taught concepts of dynamical systems modeling, linearization of nonlinear systems, stability of LTI systems, frequency response, and methods for LTI system identification
+          - Contributed to the creation of weekly homework and exams during the weekly meeting with the senior lecturers/professors of the course
+
+      - company: Purdue University
+        position: Instructor, ME 37500 Measurement and Control Systems II
+        location: West Lafayette, IN
+        start_date: 2025, 2026
+        end_date: 2025, 2026
+        summary: Summer 2026, Summer 2025
+        highlights:
+          - "Taught concepts of stability of dynamical systems and controller design in the time and frequency domain: direct pole placement, lead-lag controllers (using root locus and Bode plots), sensitivity analysis"
+          - Supervised weekly laboratory sessions and mentored student teams on hands-on final projects involving the design and implementation of a controller for a line-follower robot
+
+      - company: Purdue University
+        position: Teaching Assistant, ECE 60200 Lumped System Theory
+        location: West Lafayette, IN
+        start_date: 2022, 2025
+        end_date: 2022, 2025
+        summary: Fall 2025, Summer 2022
+        highlights:
+          - Taught students during office hours the analysis of state space models covering topics from stability of dynamical systems to observer-based feedback controller design and model order reduction
+          - Responsible for the creation and distribution of rubrics for homework/exams and their grading
+
+      - company: Purdue University
+        position: Teaching Assistant, ECE 51032 Computational Methods for Power Systems Analysis
+        location: West Lafayette, IN
+        start_date: 2025
+        end_date: 2025
+        summary: Spring 2025
+        highlights:
+          - Held office hours and led students in implementing optimization algorithms for power system analysis
+          - Graded students' homework and advised student projects based on current challenges in power systems optimization & control
+
+      - company: Escuela Superior Politécnica del Litoral
+        position: Teaching Assistant
+        location: Guayaquil, Ecuador
+        start_date: 2016
+        end_date: 2018
+        highlights:
+          - Supported instructors by leading office hours to assist students across Digital Control, Control Systems Theory, Electromagnetic Theory, and Linear Algebra
+          - Prepared lecture exercises and developed monthly quizzes to support students' learning
+
+    Service:
+      - heading: Conference Organizer
+      - bullet: Institute for Optimization, Control, and Networks (ICON) Student Research Conference, Purdue University, 2027
+      - heading: Invited Session Organizer
+      - bullet: "**J. I. Caiza**, S. Gracy, P. E. Paré, *Analysis and Control of Complex Networks*, IEEE Conference on Decision and Control (CDC), 2024"
+      - heading: Peer Reviewer
+      - bullet: IEEE Conference on Decision and Control (2026, 2025, 2024)
+      - bullet: American Control Conference (2026, 2025)
+      - bullet: IEEE Control Systems Letters (2026, 2025)
+      - bullet: IEEE Transactions on Automatic Control (2026)
+      - bullet: IFAC Workshop on Cyber-Physical & Human-Systems (2026)
+
+    Presentations:
+      - heading: Invited Talks
+      - bullet: "**J. I. Caiza**, *Optimal Distributed Mitigation of Layered Epidemic Processes*, Mathematical and Statistical Modeling of Spread and Mitigation of Epidemics, National Science Foundation: Institute for Mathematical and Statistical Innovation, 2026"
+      - bullet: "**J. I. Caiza**, *Global and Distributed Reproduction Numbers of a Multilayer SIR Model with an Infrastructure Network*, 63rd IEEE Conference on Decision and Control (CDC), Milan, Italy, 2024"
+      - bullet: "**J. I. Caiza**, *Optimal Ordering Policies for Multi-Echelon Supply Networks*, 61st IEEE Conference on Decision and Control (CDC), Cancún, Mexico, 2022"
+      - heading: Conference Talks
+      - bullet: "**J. I. Caiza**, *Improvements on Disturbances Rejection in Steam Distillation through IMC-based PID Design*, 4th IEEE Ecuador Technical Chapters Meeting (ETCM), Guayaquil, Ecuador, 2019"
+
+    Posters:
+      - bullet: "**J. I. Caiza**, *Local Reproduction Numbers in Networked Epidemic Processes: Analysis and Control*, Midwest Workshop on Control and Game Theory (MWCGT), University of Illinois Urbana-Champaign, 2025"
+      - bullet: "**J. I. Caiza**, *Global and Distributed Reproduction Numbers (DRNs) of a Multilayer SIR Model*, Annual Security Symposium, The Center for Education and Research in Information Assurance and Security (CERIAS), Purdue University, 2024"
+
+    Industry Experience:
+      - company: PepsiCo
+        position: Country Transformation Leader
+        location: Guayaquil, Ecuador
+        start_date: 2020
+        end_date: 2021
+        highlights:
+          - Designed and planned 31+ projects reducing production costs by $1.7M USD via net present value & return on investment analysis and quantitative decomposition of volume and price effects
+          - Executed $200K USD in production cost reductions by leveraging data-driven solutions and working jointly with plant managers, Supply Chain COE, and McKinsey & Company consultants
+          - Developed operations standards using statistical process control and data-driven approaches resulting in a $15K USD net production cost reduction in Q4 2020
+
+    Skills & Activities:
+      - label: Programming
+        details: Python, MATLAB & Simulink, OpenDSS, Git, Gurobi
+      - label: Languages
+        details: Spanish (native), English (proficient)

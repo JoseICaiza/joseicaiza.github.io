@@ -21,7 +21,7 @@ nav_order: 2
 <h2 class="bibliography">conferences</h2>
 {% bibliography --group_by none --query @*[category=conference]* %}
 
-<h2 class="bibliography">under review &amp; working papers</h2>
+<h2 class="bibliography">under review &amp; in preparation</h2>
 {% bibliography --group_by none --query @*[category=review]* %}
 
 </div>
